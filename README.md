@@ -49,7 +49,7 @@ python Asynchronous/Asynchronous.py
 
 เป็นการใช้ไลบรารี threading ในการเริ่มดาวน์โหลดหน้าเว็บต่างๆ พร้อมกันในเวลาเดียว โดยไม่ต้องรอให้อีกงานเสร็จสิ้นก่อน
 
-<img width="1920" height="1039" alt="result_mt" src="https://github.com/user-attachments/assets/...ลิงก์เดิมของคุณ..." />
+<img width="1920" height="1039" alt="result_mt" src="https://github.com/user-attachments/assets/d1a61ceb-b871-4319-a359-8dbe39fe8196" />
 
 **คำอธิบายภาพ:** จากภาพด้านบน จะสังเกตเห็นว่า...
 
@@ -57,6 +57,6 @@ python Asynchronous/Asynchronous.py
 
 เป็นการพัฒนาแบบไม่ซิงโครนัส...
 
-<img width="1920" height="1039" alt="result_async" src="https://github.com/user-attachments/assets/...ลิงก์เดิมของคุณ..." />
+<img width="1920" height="1039" alt="result_async" src="https://github.com/user-attachments/assets/4ca4c186-2759-463d-9646-c0bfcfae32c2" />
 
 **คำอธิบายภาพ:** โปรแกรมสามารถรันงานพร้อมกันได้...
